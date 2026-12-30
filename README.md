@@ -15,8 +15,12 @@ Free to read through December 2027. Subscribe once and get everything in your in
 
 | Newsletter | What it's about |
 |---|---|
-| [**We The People, in Tech or Not**](https://go.alexrosa.pro/wtp) | Databases, AI, career stories and business advice, no tech degree required. Hands-on labs at [lab.intechornot.com](https://lab.intechornot.com/) |
-| [**DBA: From Accidental to Pro**](https://go.alexrosa.pro/dba) | Practical SQL Server and PostgreSQL know-how: real production lessons and internals in plain words |
+| [**DBA: From Accidental to Pro**](https://go.alexrosa.pro/dba) | Practical SQL Server and PostgreSQL know-how: real production lessons and internals in plain words. Hands-on labs at [lab.dbatopro.com](https://lab.dbatopro.com/) |
+| [**We The People, in Tech or Not**](https://go.alexrosa.pro/wtp) | Databases, AI, career stories and business advice, no tech degree required |
+| [**Learn AI: From Curious to Pro**](https://learnaitopro-en.beehiiv.com/) | Short, practical AI lessons for beginners, every Monday, Wednesday and Friday. One real task per lesson, step by step, with prompts you can copy |
+| [**Aprenda IA: De Curioso a Pro**](https://learnaitopro-pt.beehiiv.com/) | The same AI lessons in Portuguese |
+| [**Aprende IA: De Curioso a Pro**](https://learnaitopro-es.beehiiv.com/) | The same AI lessons in Spanish |
+| [**Last24 Brief**](https://www.last24brief.com/) | The top breaking news stories of the past 24 hours, in one short read |
 
 ## 🧭 The journey
 
@@ -42,11 +46,10 @@ My development environment setup, kept here so a new machine is ready in minutes
 | [`my-machine-setup/git-gh-setup`](my-machine-setup/git-gh-setup) | SSH and GPG keys, signed commits, Git helper functions, a pre-commit hook, and a GitHub ruleset that requires PRs and signed commits |
 | [`my-machine-setup/os-linux`](my-machine-setup/os-linux) | Software install script and zsh profile |
 | [`my-machine-setup/os-windows`](my-machine-setup/os-windows) | Software install script, Git config and PowerShell profile |
-| [`jupyter-notebook`](jupyter-notebook) | My first Jupyter notebook |
 
 ## 🤝 Connect
 
-[alexrosa.pro](https://go.alexrosa.pro/from-github) · [LinkedIn](https://go.alexrosa.pro/linkedin) · [YouTube](https://go.alexrosa.pro/youtube) · [Instagram](https://go.alexrosa.pro/instagram) · [All links](https://alexrosa.pro/links/)
+[alexrosa.pro](https://go.alexrosa.pro/from-github) · [LinkedIn](https://go.alexrosa.pro/linkedin) · [All links](https://alexrosa.pro/links/)
 
 💬 Ask me about SQL Server, PostgreSQL and Azure databases. The best way to reach me is the [contact form](https://alexrosa.pro/#contact) or a LinkedIn message.
 
